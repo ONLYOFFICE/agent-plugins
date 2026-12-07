@@ -10,7 +10,7 @@
     {
       "name": "onlyoffice-devtools",
       "displayName": "ONLYOFFICE Developer Tools",
-      "description": "Agent skills for building integrations with ONLYOFFICE developer SDKs and tools: embed ONLYOFFICE Apps with the Embed SDK, build portal plugins with the Plugins SDK, and build React screens with the ONLYOFFICE UI kit.",
+      "description": "Agent skills for building integrations with ONLYOFFICE developer SDKs and tools: embed ONLYOFFICE Apps with the Embed SDK, build portal plugins with the Plugins SDK, build React screens with the ONLYOFFICE UI kit, integrate the ONLYOFFICE Docs editor with the Docs API, build plugins for the Docs editors, and generate or convert documents with the Document Builder and Conversion APIs.",
       "category": "development",
       "author": {
         "name": "Ascensio System SIA",
@@ -28,7 +28,11 @@
         "iframe",
         "plugins",
         "react",
-        "document-management"
+        "document-management",
+        "docs-api",
+        "document-editor",
+        "document-builder",
+        "conversion"
       ],
       "source": {
         "source": "url",
